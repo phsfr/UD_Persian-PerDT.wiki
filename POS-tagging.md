@@ -54,7 +54,7 @@ List of our original POS tags:
  * SUBR (subordinating clause) 
     * SUBR (subordinating clause)
 
-List of Universal POS tags:
+List of Universal POS tags: (from [here](https://universaldependencies.org/guidelines.html))
  * NOUN	
     * N_SING	
     * N_PL	
