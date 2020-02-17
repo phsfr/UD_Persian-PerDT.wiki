@@ -4,3 +4,4 @@ We followed these steps in tokenization:
 1. separating pronouns concatenated to nouns
 1. separating pronouns concatenated to adjectives
 1. separating multi-part verbs which are consisted of aux verbs but regarded as one token in one entry 
+1. separating multi-part nouns
