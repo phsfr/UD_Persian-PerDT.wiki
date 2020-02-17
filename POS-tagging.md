@@ -55,52 +55,53 @@ List of our original POS tags:
     * SUBR (subordinating clause)
 
 List of Universal POS tags: (from [here](https://universaldependencies.org/guidelines.html))
- * NOUN	
+ * NOUN (noun)
     * N_SING	
     * N_PL	
- * SCONJ	
+ * SCONJ (subordinating conjunction)	
     * CON	
- * ADP	
+ * ADP (adposition)
     * P	
     * PREV	
- * NUM	
+ * NUM (numeral)
     * NUM	
- * PRON	
-    * PRO	
- * PART	
+ * PRON	(pronoun)
+    * PRO
+ * PROPN (proper noun)	
+ * PART (part)	
     * CLITIC	
- * PUNCT	
+ * PUNCT (punctuation)
     * DELM	
- * DET	
+ * DET (determiner)
     * DET	
- * CCONJ	
+ * CCONJ (coordinating conjunction)	
     * CON	
- * VERB	
+ * VERB (verb)	
     * V_PP	
     * V_PRS	
     * V_PA	
     * V_SUB	
- * ADJ	
+ * ADJ (adjective)
     * ADJ	
     * ADJ_CMPR	
     * ADJ_SUP	
     * ADJ_INO	
- * AUX	
+ * AUX (auxiliary)	
     * V_PRS	
     * V_AUX	
     * V_PA	
     * V_PP	
     * V_SUB	
- * ADV
+ * ADV (adverb)
     * ADV	
     * ADV_LOC		
     * ADV_TIME	
     * ADV_COMP	
     * ADV_I	
     * ADV_NEG		
- * INTJ
+ * INTJ (interjection)
     * INT	
- * X	
+ * X (other)	
     * FW	
  * _	
     * _
