@@ -55,6 +55,7 @@ List of our original POS tags:
     * SUBR (subordinating clause)
  * POSTP (postposition) 
     * POSTP (postposition)
+
 List of Universal POS tags: (from [here](https://universaldependencies.org/guidelines.html))
  * NOUN (noun)
     * N_SING	
