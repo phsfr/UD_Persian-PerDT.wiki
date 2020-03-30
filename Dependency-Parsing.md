@@ -45,7 +45,7 @@ Current dependency relations in Dadegan:
 *   APOSTMOD: وابستۀ پسین صفت
 *   APREMOD: وابستۀ پیشین صفت
 
-Possible dependency relations in Universal version:
+Possible dependency relations in Universal version (listed from [here](https://universaldependencies.org/u/dep/index.html)):
 * acl: clausal modifier of noun (adjectival clause)
 * advcl: adverbial clause modifier
 * advmod: adverbial modifier
