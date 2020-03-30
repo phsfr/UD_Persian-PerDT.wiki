@@ -1,4 +1,5 @@
 Converting dependency parses of Dadegan to the universal version. 
+
 Current dependency relations in Dadegan:
 *   NE: اسم‌یار
 *   PART: افزودۀ پرسشی فعل
@@ -43,3 +44,42 @@ Current dependency relations in Dadegan:
 *   PREDEP: وابسته پیشین
 *   APOSTMOD: وابستۀ پسین صفت
 *   APREMOD: وابستۀ پیشین صفت
+
+Possible dependency relations in Universal version:
+* acl: clausal modifier of noun (adjectival clause)
+* advcl: adverbial clause modifier
+* advmod: adverbial modifier
+* amod: adjectival modifier
+* appos: appositional modifier
+* aux: auxiliary
+* case: case marking
+* cc: coordinating conjunction
+* ccomp: clausal complement
+* clf: classifier
+* compound: compound
+* conj: conjunct
+* cop: copula
+* csubj: clausal subject
+* dep: unspecified dependency
+* det: determiner
+* discourse: discourse element
+* dislocated: dislocated elements
+* expl: expletive
+* fixed: fixed multiword expression
+* flat: flat multiword expression
+* goeswith: goes with
+* iobj: indirect object
+* list: list
+* mark: marker
+* nmod: nominal modifier
+* nsubj: nominal subject
+* nummod: numeric modifier
+* obj: object
+* obl: oblique nominal
+* orphan: orphan
+* parataxis: parataxis
+* punct: punctuation
+* reparandum: overridden disfluency
+* root: root
+* vocative: vocative
+* xcomp: open clausal complement
